@@ -1,2 +1,1 @@
-# new-york-taxi-de-project
-NYC Taxi data pipeline on GCP — Airflow, GCS, BigQuery
+# new-york-taxi-dbt
